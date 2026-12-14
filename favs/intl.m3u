@@ -1,0 +1,4 @@
+#EXTINF:-1 tvg-id="RT" group-title="Internacionales",RT en Español
+https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
+#EXTINF:-1 tvg-id="DW" group-title="Internacionales",DW en Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
